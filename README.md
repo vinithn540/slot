@@ -24,8 +24,8 @@ Add your timetable using ```<td>``` tag.
 Execute the program using runserver command.
 
 ## PROGRAM
-![alt text](<Screenshot 2026-12-01 201921.png>)
+![alt text](<Screenshot 2026-12-01 220609.png>)
 ## OUTPUT
-![alt text](<Screenshot 2026-12-01 202024.png>)
+![alt text](<Screenshot 2026-12-01 220534.png>)
 ## RESULT
 The program for creating slot timetable using basic HTML tags is executed successfully.
